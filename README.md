@@ -1,6 +1,6 @@
-# USATT Player Links
+# Player Links for USATT Ratings
 
-A small Chrome extension for [ratings.usatt.org](https://ratings.usatt.org).
+A small unofficial Chrome extension for [ratings.usatt.org](https://ratings.usatt.org).
 
 Clicking a player there opens an overlay, but the address bar doesn't change, so
 there's no obvious way to link to that player. The site does support direct links;
