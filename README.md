@@ -22,6 +22,10 @@ The links are ordinary USATT links, so people you send them to don't need the ex
 
 ## Install
 
+**[Add it from the Chrome Web Store](https://chromewebstore.google.com/detail/player-links-for-usatt-ra/dkmlnjldlkgnfbljllohodnnepbgmmop)**
+
+Or run it from the code:
+
 1. Download or clone this repository.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose this folder.
