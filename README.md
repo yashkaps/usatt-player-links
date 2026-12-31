@@ -16,6 +16,8 @@ This extension:
 - keeps the address bar on the open player's link, including the rating tab
 - adds a **Copy link** button to the overlay
 
+![A player's overlay on ratings.usatt.org with the added Copy link button under the name](screenshot.png)
+
 The links are ordinary USATT links, so people you send them to don't need the extension.
 
 ## Install
@@ -31,3 +33,7 @@ It reads the USATT number and rating tab from the overlay, so a redesign of the 
 break it.
 
 Not affiliated with USA Table Tennis.
+
+## License
+
+[MIT](LICENSE)
