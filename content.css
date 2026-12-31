@@ -1,0 +1,21 @@
+.upl-copy {
+  margin-top: 12px;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upl-copy:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.upl-copy:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}

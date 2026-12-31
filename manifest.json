@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "USATT Player Links",
+  "version": "1.0.0",
+  "description": "Puts a direct link to the open player in the address bar on ratings.usatt.org, and adds a Copy link button.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://ratings.usatt.org/",
+        "https://ratings.usatt.org/?*",
+        "https://ratings.usatt.org/index.html*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
